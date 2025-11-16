@@ -1,6 +1,6 @@
 ## Pasos para ejecutar el proyecto
 
-1. Abrir Andorid Studio
+1. Abrir Android Studio
 2. Importar Zip
 3. Descargar `google-services.json`
 4. Colocarlo dentro de app/
